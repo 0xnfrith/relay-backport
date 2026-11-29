@@ -2,8 +2,8 @@
   "name": "relay-backport",
   "version": "0.7.2",
   "devDependencies": {
-    "@biomejs/biome": "2.6.4",
-    "@types/bun": "^1.4.4",
+    "@biomejs/biome": "2.6.8",
+    "@types/bun": "^1.4.5",
     "typescript": "^7.0.2"
   },
   "bin": {
@@ -28,6 +28,6 @@
   },
   "type": "module",
   "dependencies": {
-    "nostr-tools": "^2.25.4"
+    "nostr-tools": "^2.26.1"
   }
 }
